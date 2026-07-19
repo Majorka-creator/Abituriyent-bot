@@ -18,6 +18,6 @@ DEFAULT_CITIES = [
     "Toshkent", "Samarqand", "Buxoro", "Namangan",
     "Andijon", "Farg'ona", "Qashqadaryo", "Surxondaryo",
     "Xorazm", "Navoiy", "Jizzax", "Sirdaryo",
-    "Qoraqalpog'iston"
+    "Qoraqalpog'iston", "Umumiy"
 ]
 
